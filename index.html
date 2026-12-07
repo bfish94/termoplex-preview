@@ -8,6 +8,20 @@
   <meta name="description" content="Industrias Termoplex fabrica envases plásticos con etiquetado en molde (IML), inyección, termoformado, extrusión-soplado y preformas PET en Caracas, Venezuela. Solicite su cotización." />
   <link rel="icon" type="image/png" href="./brand/mark-96.png" />
   <meta name="theme-color" content="#000000" />
+  <link rel="apple-touch-icon" href="./brand/apple-touch-icon.png" />
+  <!-- link preview (WhatsApp, LinkedIn, iMessage…). The image must be an absolute URL: change the
+       domain here if the site is served from somewhere else. Regenerate it from tools/og.html. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Industrias Termoplex" />
+  <meta property="og:locale" content="es_VE" />
+  <meta property="og:title" content="Industrias Termoplex · Envases que venden solos" />
+  <meta property="og:description" content="Envases con etiquetado en molde (IML), inyección y PET, fabricados en Caracas. Diseñe su envase en 3D y solicite su cotización." />
+  <meta property="og:url" content="https://bfish94.github.io/termoplex-preview/" />
+  <meta property="og:image" content="https://bfish94.github.io/termoplex-preview/brand/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Vaso con etiqueta IML junto al texto «Envases que venden solos»" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="alternate" hreflang="es" href="https://termoplex.com/es/" />
   <link rel="alternate" hreflang="en" href="https://termoplex.com/en/" />
   <script type="application/ld+json">
@@ -28,9 +42,9 @@
     "sameAs": ["https://www.instagram.com/industrias_termoplex/"]
   }
   </script>
-  <script type="module" crossorigin src="./assets/index-DJ5zv0i1.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DAqH6rSL.css">
-  <link rel="modulepreload" crossorigin href="./assets/story-BOik9aSo.js">
+  <script type="module" crossorigin src="./assets/index-DYuy7yl1.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-vY3GB_oB.css">
+  <link rel="modulepreload" crossorigin href="./assets/story-BCrFFGw9.js">
   <link rel="modulepreload" crossorigin href="./assets/shared-BpSAcdAJ.js">
   <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/inter-latin-wght-normal-Dx4kXJAl.woff2">
 </head>
@@ -338,6 +352,10 @@
             </fieldset>
             <div class="cfg-cta">
               <button type="button" class="btn btn-primary" id="cfg-send" data-i18n="cfg.send">Usar este diseño en mi cotización</button>
+              <button type="button" class="cfg-reset cfg-share" id="cfg-share" aria-label="Guardar imagen de mi envase">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span id="cfg-share-t"></span>
+              </button>
               <button type="button" class="cfg-reset" id="cfg-reset" data-i18n="cfg.reset">Reiniciar</button>
             </div>
             <p class="cfg-note" data-i18n="cfg.note">Adjuntamos esta vista previa a su solicitud.</p>
@@ -511,7 +529,17 @@
           </div>
           <div class="rfq-design" id="rfq-design" hidden>
             <p class="eyebrow" data-i18n="rfq.design">Diseño adjunto</p>
-            <img id="rfq-design-img" alt="Vista previa del diseño" />
+            <div class="rd-row">
+              <img id="rfq-design-img" alt="Vista previa del diseño" />
+              <div class="rd-info">
+                <b id="rd-title"></b>
+                <span id="rd-sub"></span>
+                <div class="rd-actions">
+                  <a href="#a-medida" data-i18n="rfq.designEdit">Editar</a>
+                  <button type="button" id="rd-remove" data-i18n="rfq.designRm">Quitar</button>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -600,7 +628,14 @@
             <div class="done-ic">✓</div>
             <h3 data-i18n="rfq.doneT">¡Solicitud recibida!</h3>
             <p data-i18n="rfq.doneP">Le responderemos en un día hábil. Si es urgente, escríbanos por WhatsApp con su resumen:</p>
-            <a class="btn btn-primary" id="done-wa" target="_blank" rel="noopener" data-i18n="rfq.doneWa">Enviar resumen por WhatsApp</a>
+            <figure class="done-design" id="done-design" hidden>
+              <img id="done-design-img" alt="" />
+              <figcaption id="done-design-cap"></figcaption>
+            </figure>
+            <div class="done-actions">
+              <a class="btn btn-primary" id="done-wa" target="_blank" rel="noopener" data-i18n="rfq.doneWa">Enviar resumen por WhatsApp</a>
+              <button type="button" class="btn btn-ghost" id="done-share" hidden data-i18n="rfq.doneShare">Enviar la imagen de mi diseño</button>
+            </div>
           </div>
 
           <p class="rfq-err" id="rfq-err" role="alert"></p>
